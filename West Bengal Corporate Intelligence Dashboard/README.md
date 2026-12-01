@@ -116,4 +116,9 @@ Raw corporate datasets contain large volumes of information that are difficult t
 
 Developed an end-to-end Excel analytics solution that converts raw MCA corporate data into structured analysis and an interactive dashboard. The project demonstrates practical skills in data cleaning, transformation, exploratory analysis, visualization, and business insights.
 
+## 👨‍💻 Author
+
+**Vishal Kumar Mahto**
+
+Data Analyts | Excel | Power BI | SQL | Python
 
