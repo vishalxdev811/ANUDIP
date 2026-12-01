@@ -120,5 +120,5 @@ Developed an end-to-end Excel analytics solution that converts raw MCA corporate
 
 **Vishal Kumar Mahto**
 
-Data Analyts | Excel | Power BI | SQL | Python
+Data Analyst | Excel | Power BI | SQL | Python
 
