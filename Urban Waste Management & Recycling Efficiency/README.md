@@ -66,16 +66,15 @@ The dashboard provides an interactive analytical view to explore waste-managemen
 - Budget values vary across cities.
 - The dashboard enables exploration of collection, recycling, segregation, composting and landfill indicators.
 
-  ## 👨‍💻 Author
-
-**Vishal Kumar Mahto**
-
-Data Analytics | Excel | Power BI | SQL | Python
-
 ## Project Objective
 
 To demonstrate practical data preparation, analytical modeling, KPI development and interactive dashboard design using Power BI for urban waste management analysis.
 
 *The project analyzes the supplied datasets. Dashboard figures and observations are not independently verified official municipal statistics.*
 
+## 👨‍💻 Author
+
+**Vishal Kumar Mahto**
+
+Data Analyts | Excel | Power BI | SQL | Python
 
