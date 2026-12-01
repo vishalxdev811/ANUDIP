@@ -1,4 +1,4 @@
-# Urban Waste Management & Recycling Efficiency Intelligence
+# ♻️ Urban Waste Management & Recycling Efficiency Intelligence
 
 A Power BI Data Analytics project exploring urban waste management performance, recycling efficiency, city-level indicators and waste generation patterns.
 
@@ -14,13 +14,13 @@ A Power BI Data Analytics project exploring urban waste management performance, 
 
 [View Project Analysis Report (PDF)](https://drive.google.com/file/d/155amCszlZ4WTpYD4JIoXkNDosSU2yP49/view?usp=drive_link)
 
-## Project Overview
+## 📌 Project Overview
 
 This project focuses on analyzing urban waste management indicators using Power BI. It explores waste generation, collection efficiency, recycling, segregation, composting, landfill dependency, municipal infrastructure and budget distribution.
 
 The dashboard provides an interactive analytical view to explore waste-management patterns across cities and categories.
 
-## Key Performance Indicators
+## 📈 Key Performance Indicators
 
 - Total Waste Generated
 - Average Collection Efficiency
@@ -32,7 +32,7 @@ The dashboard provides an interactive analytical view to explore waste-managemen
 - Total Waste Collection Vehicles
 - Total Waste Management Budget
 
-## Dashboard Analysis
+## 📊 Dashboard Analysis
 
 - Waste Generation Trend Analysis
 - Waste Type Distribution
@@ -41,7 +41,7 @@ The dashboard provides an interactive analytical view to explore waste-managemen
 - KPI Performance Monitoring
 - City-level analysis and comparisons
 
-## Tools Used
+## 🛠️ Tools Used
 
 - Microsoft Excel
 - Power BI
@@ -50,7 +50,7 @@ The dashboard provides an interactive analytical view to explore waste-managemen
 - Data Cleaning & Transformation
 - Data Visualization
 
-## Interactive Features
+## 🎛️ Interactive Features
 
 - Year Filter
 - Month Filter
@@ -59,14 +59,14 @@ The dashboard provides an interactive analytical view to explore waste-managemen
 - Waste Type Filter
 - Reset Dashboard
 
-## Key Observations
+## 🔍 Key Observations
 
 - Waste generation varies considerably across the displayed observations.
 - Population and waste generation show a visually positive relationship in the scatter chart.
 - Budget values vary across cities.
 - The dashboard enables exploration of collection, recycling, segregation, composting and landfill indicators.
 
-## Project Objective
+## 🎯 Project Objective
 
 To demonstrate practical data preparation, analytical modeling, KPI development and interactive dashboard design using Power BI for urban waste management analysis.
 
@@ -76,5 +76,4 @@ To demonstrate practical data preparation, analytical modeling, KPI development 
 
 **Vishal Kumar Mahto**
 
-Data Analyts | Excel | Power BI | SQL | Python
-
+Data Analyst | Excel | Power BI | SQL | Python
